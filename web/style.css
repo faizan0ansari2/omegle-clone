@@ -1,0 +1,8 @@
+body { font-family: Arial; background: #111; color: #eee; text-align: center; }
+button { margin: 5px; padding: 8px; }
+#videoArea { display: flex; justify-content: center; gap: 10px; margin: 10px; }
+video { width: 45%; background: #000; }
+#messages { height: 200px; overflow-y: auto; border: 1px solid #444; margin: 10px; padding: 5px; }
+.msg.me { text-align: right; color: lightgreen; }
+.msg.them { text-align: left; color: lightblue; }
+.hidden { display: none; }
